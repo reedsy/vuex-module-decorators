@@ -1,6 +1,6 @@
 {
   "name": "@reedsy/vuex-module-decorators",
-  "version": "2.0.0-reedsy-2.0.1",
+  "version": "2.0.0-reedsy-2.0.2",
   "description": "Decorators to make class-like Vuex modules",
   "main": "dist/cjs/index.js",
   "types": "dist/types/index.d.ts",
@@ -27,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/championswimmer/vuex-module-decorators.git"
+    "url": "git+https://github.com/reedsy/vuex-module-decorators.git"
   },
   "keywords": [
     "vuex",
